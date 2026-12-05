@@ -278,7 +278,7 @@ export const COMPANY_INFO = {
   serviceAreaShort: 'Kolkata Client-Location Visits · Global Remote',
   visitPolicy:
     'No walk-in office required — Personal on-site visits are available directly at your location in Kolkata & nearby areas, plus live Zoom / Google Meet / WhatsApp consultations worldwide.',
-  googleMapsShareUrl: 'https://share.google/aLd3PVyUttz1nfjRZ',
+  googleMapsShareUrl: 'https://share.google/cjNlXFqgK027PHbnR',
   founderWebsiteUrl: 'https://iai-zeta.vercel.app/',
   email: 'ishteaqueofficial@gmail.com',
   phoneDisplay: '+91 8617 273 074',
