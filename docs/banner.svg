@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="A&amp;I Consultancy — Business Growth, Technology and Automation">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070C16" />
+      <stop offset="55%" stop-color="#0B1528" />
+      <stop offset="100%" stop-color="#0F1F3D" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D4ED8" />
+      <stop offset="50%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.55" />
+    </pattern>
+  </defs>
+
+  <!-- Background & Architectural Grid -->
+  <rect width="1200" height="320" rx="18" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="18" fill="url(#gridPattern)" />
+
+  <!-- Animated Ambient Glow Orbs -->
+  <circle cx="960" cy="110" r="140" fill="#1D4ED8" fill-opacity="0.14">
+    <animate attributeName="r" values="130;160;130" dur="6s" repeatCount="indefinite" />
+    <animate attributeName="fill-opacity" values="0.12;0.22;0.12" dur="6s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="220" cy="260" r="110" fill="#10B981" fill-opacity="0.09">
+    <animate attributeName="r" values="100;130;100" dur="7s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated Data Flow Lines -->
+  <path d="M 760 80 L 920 80 L 960 120 L 1110 120" fill="none" stroke="#3B82F6" stroke-width="2" stroke-opacity="0.4" stroke-dasharray="8 6">
+    <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="2.5s" repeatCount="indefinite" />
+  </path>
+  <path d="M 790 215 L 940 215 L 980 175 L 1110 175" fill="none" stroke="#10B981" stroke-width="2" stroke-opacity="0.4" stroke-dasharray="8 6">
+    <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="3s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Floating Interactive Nodes (Right Side) -->
+  <g transform="translate(860, 108)">
+    <rect x="0" y="0" width="250" height="104" rx="12" fill="#0D1526" fill-opacity="0.92" stroke="#1E3A8A" stroke-width="1.2">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="4.5s" repeatCount="indefinite" />
+    </rect>
+    <circle cx="24" cy="26" r="5" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite" />
+    </circle>
+    <text x="38" y="30" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">
+      LIVE PRODUCTION · VERCEL
+    </text>
+    <text x="20" y="58" fill="#F8FAFC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="700">
+      5 Interactive Project Demos
+    </text>
+    <text x="20" y="80" fill="#60A5FA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">
+      3D Studio · HRMS · Automation · BI
+    </text>
+  </g>
+
+  <!-- Brand Pill -->
+  <rect x="64" y="54" width="248" height="28" rx="14" fill="#1D4ED8" fill-opacity="0.2" stroke="#3B82F6" stroke-opacity="0.45" />
+  <circle cx="82" cy="68" r="4" fill="#60A5FA">
+    <animate attributeName="r" values="3.5;5;3.5" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <text x="94" y="72" fill="#93C5FD" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="0.8">
+    A&amp;I CONSULTANCY · KOLKATA
+  </text>
+
+  <!-- Main Title -->
+  <text x="64" y="136" fill="#FFFFFF" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">
+    A&amp;I Consultancy
+  </text>
+
+  <!-- Subtitle -->
+  <text x="64" y="176" fill="#CBD5E1" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="500">
+    Business Growth, Web &amp; App Engineering, AI Automation &amp; HRMS
+  </text>
+
+  <!-- Animated Accent Progress Bar -->
+  <rect x="64" y="204" width="420" height="4" rx="2" fill="#1E293B" />
+  <rect x="64" y="204" width="220" height="4" rx="2" fill="url(#accentGrad)">
+    <animate attributeName="width" values="140;420;140" dur="5s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Footer Tech Pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">
+    <rect x="64" y="232" width="108" height="28" rx="8" fill="#0D1526" stroke="#1E293B" />
+    <text x="80" y="250" fill="#E2E8F0">React 19</text>
+
+    <rect x="182" y="232" width="112" height="28" rx="8" fill="#0D1526" stroke="#1E293B" />
+    <text x="197" y="250" fill="#E2E8F0">TypeScript</text>
+
+    <rect x="304" y="232" width="96" height="28" rx="8" fill="#0D1526" stroke="#1E293B" />
+    <text x="321" y="250" fill="#E2E8F0">Vite 8</text>
+
+    <rect x="410" y="232" width="106" height="28" rx="8" fill="#0D1526" stroke="#1E293B" />
+    <text x="424" y="250" fill="#E2E8F0">Three.js</text>
+
+    <rect x="526" y="232" width="132" height="28" rx="8" fill="#0D1526" stroke="#1E293B" />
+    <text x="541" y="250" fill="#34D399">Tailwind v4</text>
+  </g>
+</svg>
