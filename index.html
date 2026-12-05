@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#F6F7F9" id="theme-color-meta" />
+    <title>A&amp;I Consultancy — Business Growth, Technology &amp; Automation</title>
+    <meta
+      name="description"
+      content="A&I Consultancy delivers Web Development, Mobile Applications, UI/UX Design, AI Solutions, Cloud Infrastructure, Digital Marketing, and Business Automation."
+    />
+    <meta property="og:title" content="A&amp;I Consultancy — Business Growth, Technology &amp; Automation" />
+    <meta
+      property="og:description"
+      content="A&I Consultancy delivers Web Development, Mobile Applications, UI/UX Design, AI Solutions, Cloud Infrastructure, Digital Marketing, and Business Automation."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('ai-consultancy-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = stored ? stored === 'dark' : prefersDark;
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+            var meta = document.getElementById('theme-color-meta');
+            if (meta) meta.setAttribute('content', '#070C16');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F6F7F9] dark:bg-[#070C16] text-[#0B1220] dark:text-slate-100 antialiased selection:bg-[#1D4ED8] selection:text-white transition-colors duration-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
